@@ -1,2 +1,2 @@
 # nsmq-store
-Selling NSMQ trial questions 
+Students learning, practice and quiz platform 
